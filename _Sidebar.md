@@ -3,6 +3,7 @@
 - [⬇️ Installation](Installation)
 - [📖 User Manual](User-Manual)
 - [✨ What's New](Whats-New)
+- [💬 Discord setup](Discord)
 - [❓ FAQ](FAQ)
 - [🛣️ Roadmap](Roadmap)
 

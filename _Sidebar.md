@@ -24,4 +24,4 @@
 - [Command line](User-Manual#19-command-line)
 - [Troubleshooting](User-Manual#20-troubleshooting)
 
-[GitHub repository](https://github.com/qrussell/redstonepanel)
+[GitHub repository](https://github.com/qrussell/redstonepanel) · [Discord](https://discord.gg/B5YkQm3zaX)

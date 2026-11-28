@@ -96,6 +96,21 @@ can), and Windows 10 installs with an end-of-support note. Windows on ARM comes 
   approves them. Trusted invites (your friends' link) skip approval; losing the role takes the
   name off again. Names you add by hand are never touched.
 
+### 1.29: web addresses through Cloudflare Tunnel *(planned)*
+
+- **Cloudflare Tunnel, set up for you.** Paste a Cloudflare API token, pick your domain and names
+  (like `panel.example.org` and `play.example.org`) and press **Set up a tunnel**: the panel
+  installs cloudflared from Cloudflare's own source, makes the tunnel and sets up DNS itself, with
+  no commands to run. No router forwards for the web pages and a real certificate. Already run
+  cloudflared? The panel adds its names to your tunnel instead. **Remove the tunnel** takes it all
+  away again. In a cluster the master
+  serves every join page, so only the master needs a tunnel. Game ports still need port
+  forwarding.
+- **Server names on Cloudflare.** With the same token, give each game server a name like
+  `survival.example.org`: a DNS-only record to your public address (kept up to date when it
+  changes) and, for Java servers on other ports, an SRV record so players type just the name.
+  Game ports are still forwarded on the router.
+
 ## Ideas under consideration
 
 Suggested after 1.15 and not scheduled yet. Each one fits the panel's rules; the ones marked ⭐
@@ -106,7 +121,8 @@ close the gaps people most often notice when choosing a panel.
 | **Cloudflare Tunnel for the master panel** (opt-in): paste a tunnel token in Panel Settings and reach the panel at your own hostname, with no port opened or forwarded on your router. Game traffic is unchanged. | Reaching the panel from outside today means opening a port and handling a certificate. A tunnel needs neither, and keeps your home IP address private. |
 | **Whitelist kept in step across servers** from the cluster master. | Today each server's whitelist is changed on its own. |
 | **Scheduled commands and announcements** (for example a daily message or `/save-all`). | Common on other panels, and a natural use of the same systemd timers as restarts. |
-| **World tools:** upload a world, start a fresh world with a seed, pre-generate with Chunky from a button. | World downloads already exist; the other direction is missing. |
+| **World library** *(suggested for 1.31, after the world Map)*: save a server's world to a library with a name and note, upload a world (`.zip` or `.mcworld`), load a saved world into a server or start a new server from it, switch a server between worlds, and keep a removed server's world. Library worlds are never pruned and can go to off-site backup storage. | Today a world belongs to one server: backups follow its schedule, and only the active world can be downloaded. |
+| **World tools:** start a fresh world with a seed, pre-generate with Chunky from a button. | Uploading a world is part of the world library. |
 | **Discord two-way bridge:** game chat to a channel and back. | Builds on the existing webhooks. |
 
 ## Later, when someone asks for it

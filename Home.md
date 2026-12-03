@@ -14,6 +14,13 @@ installs with one command or an installer and updates with `apt` (or **Update no
 | ⬇️ **[Installation](Installation)** | Windows installer, or on Linux one command, apt by hand or a `.deb`. First steps after installing. |
 | 📖 **[User Manual](User-Manual)** | Every feature, step by step, with screenshots. |
 | ✨ **[What's New](Whats-New)** | The highlights of every release, newest first. |
+| 🚀 **[Quick start](Quick-Start)** | One Java and one Bedrock server running in about 15 minutes. |
+| 🔧 **[Server maintenance](Server-Maintenance)** | A routine, and why each server setting might be needed. |
+| 🧱 **[Modded servers](Modded-Servers)** | Loaders, modpacks, mods, memory and ports. |
+| 🖧 **[Adding nodes](Adding-Nodes)** | Add Linux, Windows and Pi machines to a cluster. |
+| 🗺️ **[Architecture](Architecture)** | Diagrams of what talks to what, and which ports to open. |
+| 🧭 **[Setup guides](Setup-Guides)** | Start to finish: one machine, Windows, Pi, router and pfSense, Bedrock, clusters, Cloudflare, Discord. |
+| 🤖 **[Discord setup guide](Discord-Setup-Guide)** | The Developer Portal, the bot, roles, Onboarding and who plays on which server. |
 | 💬 **[Discord](Discord)** | Set up a Discord for your community: a private space per Minecraft server, the panel's alerts, chat bridges and voice. |
 | ❓ **[FAQ](FAQ)** | Is RedstonePanel right for you? Common questions and answers. |
 | 🛣️ **[Roadmap](Roadmap)** | What's coming next, and ideas being considered. |

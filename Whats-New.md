@@ -9,6 +9,23 @@ the dashboard.
 
 ---
 
+## 1.34.0: Minecraft chat in Discord *(December 2026)*
+
+- **Minecraft chat in Discord** under Panel Settings → Discord, off by default: the panel's bot
+  posts each server's chat in Discord, and with **Both ways** messages from Discord reach the game
+  as `[Discord] Name: text`. Nothing is installed on the server (Bedrock uses the chat relay pack
+  from Live Chat), and what's typed in Discord can never become a command.
+- **One Discord channel per server**: chat goes in the channel the server list made for it, readable
+  by the roles that open the server. **Chat in a separate channel** gives it one of its own.
+- What you send from **Live Chat** in the panel goes to Discord too.
+- On a cluster, Discord channel names start with the machine's name (`#vader-minecraft-bedrock`).
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qrussell/redstonepanel/main/docs/guide/images/light/discord-chat.png"><img src="https://raw.githubusercontent.com/qrussell/redstonepanel/main/docs/guide/images/discord-chat.png" alt="Minecraft chat in Discord settings" width="640"></picture>
+
+[Release notes](https://github.com/qrussell/redstonepanel/blob/main/release-notes/v1.34.0.md)
+
+---
+
 ## 1.33.4: open on router, and a proxy switch *(December 2026)*
 
 - **Open on router (UPnP)** on Port forwarding, off by default: each machine asks your router to

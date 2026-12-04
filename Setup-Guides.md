@@ -8,6 +8,7 @@ want to do.
 | Set the panel up from nothing | [The guide: set up the panel](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/README.md) |
 | Install it | [Installation](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/installation.md) |
 | Have one Java and one Bedrock server running in 15 minutes | [Quick start](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/quick-start.md) |
+| See every way to deploy, with a diagram for each | [Deployment layouts](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/deployment-layouts.md), [deployment reference](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/deployments.md) |
 | Run it on one Linux machine, a Windows PC or a Raspberry Pi | Setup guides [A, Linux](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/setup-guides.md#a-one-linux-machine-java-or-bedrock), [B, Windows](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/setup-guides.md#b-one-windows-pc), [C, Raspberry Pi](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/setup-guides.md#c-a-raspberry-pi) |
 | Let players from the internet in | [Which network setup is mine?](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/network-setup.md) |
 | Run Bedrock for outside players behind pfSense or OPNsense | [Setup guide E](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/setup-guides.md#e-bedrock-behind-pfsense-or-opnsense) |

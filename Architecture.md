@@ -217,7 +217,7 @@ Defender Firewall) and the master must reach each node's 8443.
 
 ---
 
-**Related pages:** [Setup guides](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/setup-guides.md) · [Quick start](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/quick-start.md) ·
+**Related pages:** [Deployment layouts](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/deployment-layouts.md) · [Deployment guides](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/deployments.md) · [Setup guides](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/setup-guides.md) · [Quick start](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/quick-start.md) ·
 [Adding nodes](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/adding-nodes.md) · [User Manual → Port forwarding](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/03-the-dashboard.md#port-forwarding)
 
 ---

@@ -2,6 +2,7 @@
 
 - [🧠 How it works](How-It-Works)
 - [🗺️ Architecture](Architecture)
+- [🧩 Deployment layouts](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/deployment-layouts.md)
 - [❓ FAQ](FAQ)
 - [🛣️ Roadmap](Roadmap)
 - [🧭 Which guide do I need?](Setup-Guides)
@@ -11,6 +12,7 @@
 - [📖 Set up the panel](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/README.md)
 - [⬇️ Installation](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/installation.md)
 - [🚀 Quick start](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/quick-start.md)
+- [🧭 Deployment guides](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/deployments.md)
 - [🌐 Network setup](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/network-setup.md)
 - [💾 Backups and restore](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/backups-and-restore.md)
 - [🤖 Discord guides](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/discord-guides.md)

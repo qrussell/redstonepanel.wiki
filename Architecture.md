@@ -54,7 +54,7 @@ flowchart LR
 ```
 
 - **Carrier-grade NAT** (a 100.64 to 100.127 address) or **double NAT** (a private WAN address)
-  means nothing here can work; see [Setup guides → D](Setup-Guides#d-players-from-the-internet).
+  means nothing here can work; see [Setup guides → D](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/setup-guides.md#d-players-from-the-internet).
 - Players at home use the machine's LAN address; many routers don't loop the public address back.
 
 ## 3. A cluster: master and nodes
@@ -217,8 +217,8 @@ Defender Firewall) and the master must reach each node's 8443.
 
 ---
 
-**Related pages:** [Setup guides](Setup-Guides) · [Quick start](Quick-Start) ·
-[Adding nodes](Adding-Nodes) · [User Manual → Port forwarding](User-Manual#port-forwarding)
+**Related pages:** [Setup guides](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/setup-guides.md) · [Quick start](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/quick-start.md) ·
+[Adding nodes](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/guides/adding-nodes.md) · [User Manual → Port forwarding](https://github.com/qrussell/redstonepanel/blob/main/docs/guide/03-the-dashboard.md#port-forwarding)
 
 ---
 *Generated from [`docs/wiki/Architecture.md`](https://github.com/qrussell/redstonepanel/blob/main/docs/wiki/Architecture.md); edit it there.*
